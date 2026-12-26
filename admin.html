@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Basic Maths</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">∑ BASIC MATHS</div>
+    <nav>
+        <a href="index.html">View Website</a>
+        <a href="topics.html">View Topics</a>
+    </nav>
+</header>
+
+<main class="admin-container">
+
+    <!-- LOGIN SECTION -->
+
+    <section id="admin-login-section" class="section">
+
+        <h1>Admin Login</h1>
+
+        <p class="admin-subtitle">
+            Sign in to manage Basic Maths learning materials.
+        </p>
+
+        <form id="admin-login-form" class="admin-form">
+
+            <label for="admin-email">Email Address</label>
+            <input
+                type="email"
+                id="admin-email"
+                placeholder="Enter your email"
+                required
+            >
+
+            <label for="admin-password">Password</label>
+            <input
+                type="password"
+                id="admin-password"
+                placeholder="Enter your password"
+                required
+            >
+
+            <button type="submit">Login</button>
+
+            <p id="login-message"></p>
+
+        </form>
+
+    </section>
+
+
+    <!-- ADMIN DASHBOARD -->
+
+    <div id="admin-dashboard" hidden>
+
+        <div class="admin-welcome">
+            <div>
+                <h1>Admin Dashboard</h1>
+                <p class="admin-subtitle">
+                    Manage your mathematics learning materials.
+                </p>
+            </div>
+
+            <button type="button" id="admin-logout-button">
+                Logout
+            </button>
+        </div>
+
+
+        <!-- TOPIC MANAGEMENT -->
+
+        <section class="section">
+
+            <div class="admin-welcome">
+                <div>
+                    <h2>Manage Topics</h2>
+                    <p>Add lessons, edit existing topics or remove old ones.</p>
+                </div>
+
+                <a href="add-topic.html" class="admin-add-button">
+                    + Add New Topic
+                </a>
+            </div>
+
+        </section>
+
+        <section class="section">
+
+            <h2>Your Topics</h2>
+
+            <div id="admin-topics-list">
+                <p>Loading topics...</p>
+            </div>
+
+        </section>
+
+
+        <!-- ANNOUNCEMENT MANAGEMENT -->
+
+        <section class="section">
+
+            <h2>Manage Announcements</h2>
+
+            <p>
+                Add a title and the website visitors should open
+                when they click it.
+            </p>
+
+            <form id="announcement-form" class="admin-form">
+
+                <label for="announcement-title">
+                    Announcement Title
+                </label>
+
+                <input
+                    type="text"
+                    id="announcement-title"
+                    placeholder="Example: Police Recruitment"
+                    required
+                >
+
+                <label for="announcement-link">
+                    Destination Link
+                </label>
+
+                <input
+                    type="url"
+                    id="announcement-link"
+                    placeholder="https://example.com"
+                    required
+                >
+
+                <button type="submit">
+                    Publish Announcement
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="section">
+
+            <h2>Your Announcements</h2>
+
+            <div id="admin-announcements-list">
+                <p>Loading announcements...</p>
+            </div>
+
+        </section>
+
+    </div>
+
+</main>
+
+<footer>
+    <p>© 2026 Basic Maths</p>
+</footer>
+
+<!-- SUPABASE LIBRARY -->
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<!-- SUPABASE CONFIGURATION -->
+
+<script src="supabase-config.js"></script>
+
+<!-- ADMIN JAVASCRIPT -->
+
+<script src="admin.js"></script>
+
+</body>
+</html>

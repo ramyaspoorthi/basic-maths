@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add New Topic | Basic Maths</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">Ⓐ BASIC MATHS</div>
+    <nav>
+        <a href="admin.html">Dashboard</a>
+        <a href="index.html">View Website</a>
+    </nav>
+</header>
+
+<main class="topic-editor">
+
+    <div class="editor-heading">
+        <h1>Add New Topic</h1>
+        <div>
+            <button type="button" class="draft-btn">Save Draft</button>
+            <button type="button" class="publish-btn">Publish</button>
+        </div>
+    </div>
+
+    <hr>
+
+    <section class="topic-details">
+
+        <div>
+            <label for="topic-name">Topic Name</label>
+            <input
+                id="topic-name"
+                type="text"
+                placeholder="Type any topic name..."
+                required
+            >
+            <p>This is the title displayed on the public Maths topic card.</p>
+        </div>
+
+        <div>
+            <label for="cover-image">Topic Cover Image</label>
+            <input
+                id="cover-image"
+                type="file"
+                accept="image/*"
+            >
+            <p>A default maths illustration will be used if left blank.</p>
+        </div>
+
+    </section>
+
+    <h2>Lesson Content</h2>
+
+    <section class="editor-toolbar">
+
+        <div class="format-tools">
+
+            <select id="text-format">
+                <option value="p">Normal text</option>
+                <option value="h2">Heading</option>
+                <option value="h3">Subheading</option>
+            </select>
+
+            <button type="button" data-command="bold"><b>B</b></button>
+            <button type="button" data-command="italic"><i>I</i></button>
+            <button type="button" data-command="underline"><u>U</u></button>
+            <button type="button" data-command="insertUnorderedList">☷</button>
+            <button type="button" data-command="insertOrderedList">1.</button>
+
+        </div>
+
+        <div class="insert-tools">
+            <span>Insert:</span>
+
+            <button type="button" id="insert-text">T Text</button>
+            <button type="button" id="insert-image">▧ Image</button>
+
+            <button type="button" id="insert-video">▷ YouTube Video</button>
+
+            <button type="button" id="insert-upload-video">
+                ↑ Upload Video
+            </button>
+
+            <button type="button" id="insert-pdf">▤ PDF Notes</button>
+            <button type="button" id="insert-link">↗ External Link</button>
+        </div>
+
+        <input type="file" id="image-file" accept="image/*" hidden>
+
+        <input type="file" id="video-file" accept="video/mp4,video/webm" hidden>
+
+        <input type="file" id="pdf-file" accept="application/pdf" hidden>
+
+    </section>
+
+    <section class="lesson-paper">
+
+        <label for="lesson-heading">Lesson Heading</label>
+
+        <input
+            id="lesson-heading"
+            type="text"
+            placeholder="Enter the main heading for this lesson..."
+        >
+
+        <hr>
+
+        <div
+            id="lesson-content"
+            contenteditable="true"
+            class="lesson-content"
+        >
+            <p>Start writing your lesson explanation here...</p>
+        </div>
+
+    </section>
+
+</main>
+
+<!-- SUPABASE LIBRARY -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<!-- SUPABASE CONFIGURATION -->
+<script src="supabase-config.js"></script>
+
+<!-- TOPIC EDITOR JAVASCRIPT -->
+<script src="add-topic.js"></script>
+
+</body>
+</html>

@@ -1215,3 +1215,60 @@ body:has(.homepage-grid) .footer {
     }
 
 }
+/* SMART TOPIC SEARCH BAR */
+
+.topic-search-box {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 5px 18px;
+    background: #fff;
+    border: 1px solid #c9d2c8;
+    border-radius: 30px;
+    transition: 0.2s ease;
+}
+
+.topic-search-box:focus-within {
+    border-color: #244b37;
+    box-shadow: 0 0 0 3px rgba(36, 75, 55, 0.10);
+}
+
+.search-icon {
+    font-size: 19px;
+    margin-right: 12px;
+}
+
+.topic-search-box input {
+    flex: 1;
+    width: 100%;
+    border: none;
+    outline: none;
+    padding: 12px 0;
+    font-size: 16px;
+    background: transparent;
+    color: #263d32;
+}
+
+.topic-search-box input::placeholder {
+    color: #89938b;
+}
+
+.search-message {
+    text-align: center;
+    color: #68766b;
+    font-size: 14px;
+    margin: 8px 0 18px;
+}
+
+@media (max-width: 600px) {
+    .topic-search-box {
+        max-width: 100%;
+        padding: 4px 13px;
+    }
+
+    .topic-search-box input {
+        font-size: 14px;
+    }
+}

@@ -32,7 +32,6 @@
 
     </header>
 
-
     <!-- TOPICS PAGE -->
     <main class="container">
 
@@ -45,8 +44,7 @@
             </p>
         </section>
 
-
-        <!-- TOPIC GRID -->
+        <!-- TOPIC SEARCH -->
         <section class="topics-section">
 
             <h2>Available Topics</h2>
@@ -55,6 +53,22 @@
                 Select a topic to explore its learning materials.
             </p>
 
+            <div class="topic-search-box">
+
+                <span class="search-icon">🔍</span>
+
+                <input
+                    type="search"
+                    id="topics-search"
+                    placeholder="Search mathematics topics..."
+                    autocomplete="off"
+                >
+
+            </div>
+
+            <p id="search-message" class="search-message"></p>
+
+            <!-- TOPIC GRID -->
             <div class="topics-grid" id="topics-grid">
                 <!-- Topics will appear here automatically -->
             </div>
@@ -62,7 +76,6 @@
         </section>
 
     </main>
-
 
     <!-- FOOTER -->
     <footer class="footer">
@@ -74,7 +87,6 @@
         <p>© 2026 Basic Maths. All rights reserved.</p>
 
     </footer>
-
 
     <!-- SUPABASE LIBRARY -->
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>

@@ -982,3 +982,201 @@ td {
     color: #777777;
     padding: 15px 0;
 }
+
+/* =========================================
+   NEW BASIC MATHS HOMEPAGE DESIGN
+========================================= */
+
+/* Homepage colours */
+body:has(.homepage-grid) {
+    background: #f7f5ed;
+    color: #263d32;
+}
+
+/* Single clean header */
+body:has(.homepage-grid) .header {
+    background: #244b37;
+    padding: 20px 7%;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+/* Main homepage layout */
+body:has(.homepage-grid) .container {
+    width: 90%;
+    max-width: 1150px;
+    margin: 55px auto;
+}
+
+.homepage-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: stretch;
+}
+
+/* Maths and announcement panels */
+.home-panel {
+    background: #fff;
+    border: 1px solid #e6e4d9;
+    border-radius: 16px;
+    padding: 25px;
+    min-width: 0;
+    box-shadow: 0 4px 15px rgba(36,75,55,0.05);
+}
+
+.home-panel h2 {
+    color: #244b37;
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin-bottom: 22px;
+}
+
+/* Maths card */
+.home-panel .maths-card {
+    display: block;
+    width: 100%;
+    padding: 0;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #f7f5ed;
+    border: 1px solid #e5e9df;
+}
+
+.home-panel .maths-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.09);
+}
+
+/* Maths cover image */
+.maths-cover {
+    display: block;
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.home-panel .maths-card h3 {
+    font-size: 21px;
+    margin: 13px 0 2px;
+    color: #244b37;
+}
+
+.home-panel .maths-card p {
+    padding-bottom: 14px;
+    color: #68766b;
+}
+
+/* Announcements */
+.home-panel .announcement-list {
+    margin-top: 0;
+    gap: 12px;
+}
+
+.home-panel .announcement-item {
+    background: #f7f5ed;
+    border: 1px solid #e5e9df;
+    border-radius: 10px;
+    padding: 17px;
+}
+
+.home-panel .announcement-item a {
+    color: #244b37;
+    font-size: 16px;
+}
+
+.home-panel .announcement-item:hover {
+    background: #edf2e9;
+    border-color: #78947c;
+}
+
+.home-panel .empty-message {
+    color: #788278;
+    text-align: left;
+    padding: 15px 0;
+}
+
+/* Homepage footer */
+body:has(.homepage-grid) .footer {
+    background: #244b37;
+    margin-top: 70px;
+}
+
+/* Mobile homepage */
+@media (max-width: 600px) {
+
+    body:has(.homepage-grid) .header {
+        padding: 16px 5%;
+        gap: 13px;
+    }
+
+    body:has(.homepage-grid) .container {
+        width: 94%;
+        margin: 28px auto;
+    }
+
+    .homepage-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .home-panel {
+        padding: 13px;
+        border-radius: 12px;
+    }
+
+    .home-panel h2 {
+        font-size: 17px;
+        margin-bottom: 15px;
+    }
+
+    .maths-cover {
+        height: 125px;
+    }
+
+    .home-panel .maths-card h3 {
+        font-size: 16px;
+    }
+
+    .home-panel .maths-card p {
+        font-size: 12px;
+    }
+
+    .home-panel .announcement-item {
+        padding: 12px 9px;
+    }
+
+    .home-panel .announcement-item a {
+        font-size: 13px;
+        overflow-wrap: anywhere;
+    }
+
+    .home-panel .empty-message {
+        font-size: 12px;
+        padding: 8px 0;
+    }
+}
+/* FIX MOBILE HOMEPAGE BACKGROUND */
+@media (max-width: 600px) {
+    body:has(.homepage-grid) {
+        background: #f7f5ed !important;
+        color: #263d32 !important;
+    }
+
+    body:has(.homepage-grid) .container {
+        background: transparent !important;
+    }
+
+    .homepage-grid {
+        background: transparent !important;
+    }
+
+    .home-panel {
+        background: #fff !important;
+        color: #263d32 !important;
+    }
+
+    .home-panel h2 {
+        color: #244b37 !important;
+    }
+}

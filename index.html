@@ -4,37 +4,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Basic Maths | Learning Portal</title>
+
     <link rel="stylesheet" href="style.css">
-    <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Basic Maths | Learning Portal</title>
-    <link rel="stylesheet" href="style.css">
-<meta name="google-site-verification" content="PbaCk65Jt-PDvJq8V65jt35v10tARAlELvMOwCW7iBE" />
+
+    <meta name="google-site-verification" content="PbaCk65Jt-PDvJq8V65jt35v10tARAlELvMOwCW7iBE" />
 </head>
 
 <body>
 
     <!-- HEADER -->
     <header class="header">
+
         <div class="logo">
             <span class="logo-icon">∑</span>
-            <div>
-                <h1>BASIC MATHS</h1>
-                <p>Learn • Understand • Explore</p>
-            </div>
-        </div>
-</head>
 
-<body>
-
-    <!-- HEADER -->
-    <header class="header">
-        <div class="logo">
-            <span class="logo-icon">∑</span>
             <div>
                 <h1>BASIC MATHS</h1>
                 <p>Learn • Understand • Explore</p>
@@ -46,71 +31,69 @@
             <a href="#maths">Maths</a>
             <a href="#announcements">Announcements</a>
         </nav>
+
     </header>
 
-    <!-- WELCOME SECTION -->
+
+    <!-- MAIN HOMEPAGE -->
     <main class="container">
 
-        <section class="welcome">
-            <h2>Welcome to Basic Maths</h2>
-            <p>
-                Your learning space for mathematics,
-                explanations and educational resources.
-            </p>
-        </section>
+        <div class="homepage-grid">
 
-        <!-- MATHS SECTION -->
-        <section id="maths" class="maths-section">
+            <!-- MATHS BOX -->
+            <section id="maths" class="home-panel maths-panel">
 
-            <h2>Mathematics Learning</h2>
-
-            <p class="section-description">
-                Explore mathematics topics and learning materials.
-            </p>
-
-            <div class="maths-grid">
+                <h2>Mathematics</h2>
 
                 <a href="topics.html" class="maths-card">
-                    <div class="maths-symbol">∑</div>
+
+                    <img src="maths-cover.webp" alt="Mathematics" class="maths-cover">
+
                     <h3>MATHS</h3>
+
                     <p>Explore Topics</p>
+
                 </a>
 
-            </div>
+            </section>
 
-        </section>
 
-        <!-- ANNOUNCEMENTS SECTION -->
-        <section id="announcements" class="announcement-section">
+            <!-- ANNOUNCEMENTS BOX -->
+            <section id="announcements" class="home-panel announcement-panel">
 
-            <h2>Latest Announcements</h2>
+                <h2>Announcements</h2>
 
-            <p class="section-description">
-                Important educational news and updates.
-            </p>
+                <div id="announcement-list" class="announcement-list">
 
-            <div id="announcement-list" class="announcement-list">
+                    <p class="empty-message">
+                        Announcements will appear here.
+                    </p>
 
-                <p class="empty-message">
-                    Announcements will appear here.
-                </p>
+                </div>
 
-            </div>
+            </section>
 
-        </section>
+        </div>
 
     </main>
 
+
     <!-- FOOTER -->
     <footer class="footer">
+
         <h3>BASIC MATHS</h3>
+
         <p>Learning makes everything possible.</p>
+
         <p>© 2026 Basic Maths. All rights reserved.</p>
+
     </footer>
 
+
+    <!-- SCRIPTS -->
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="supabase-config.js"></script>
-<script src="script.js"></script>
+    <script src="supabase-config.js"></script>
+    <script src="script.js"></script>
 
 </body>
 </html>
